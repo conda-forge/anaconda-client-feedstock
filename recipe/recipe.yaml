@@ -50,6 +50,7 @@ requirements:
     - requests-toolbelt >=0.9.1
     - setuptools >=58.0.4
     - tqdm >=4.56.0
+    - typer >=0.17,<0.26
     - urllib3 >=1.26.4
     # Technically an `[extra]`, but fails to upload on any `icon`
     # https://github.com/conda-forge/anaconda-client-feedstock/issues/57
