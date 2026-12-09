@@ -11,9 +11,6 @@ package:
 source:
   url: https://github.com/anaconda/anaconda-client/archive/${{ version }}.tar.gz
   sha256: b0a3ee3e346d5798dedd12d2300fa6b1099a258ea28beea1fa02f6901f85ff14
-  patches:
-    # https://github.com/anaconda/anaconda-client/pull/942
-    - 0001-restore-upload-label-aliases-with-user.patch
 
 build:
   number: 0
