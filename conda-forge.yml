@@ -1,5 +1,5 @@
 bot:
-  inspection: hint-all
+  inspection: hint
 conda_forge_output_validation: true
 conda_build:
   pkg_format: '2'
@@ -9,6 +9,6 @@ github:
   tooling_branch_name: main
 # Keep a compatible uploader until this backport is published.
 remote_ci_setup:
-  - conda-forge-ci-setup=4
-  - conda-build>=26.3
-  - anaconda-client<1.15
+- conda-forge-ci-setup=4
+- conda-build>=26.3
+- anaconda-client<1.15
